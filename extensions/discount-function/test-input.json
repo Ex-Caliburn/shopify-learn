@@ -1,0 +1,45 @@
+{
+  "cart": {
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/1",
+        "quantity": 3,
+        "cost": {
+          "subtotalAmount": {
+            "amount": "75.00",
+            "currencyCode": "USD"
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/CartLine/2", 
+        "quantity": 1,
+        "cost": {
+          "subtotalAmount": {
+            "amount": "150.00",
+            "currencyCode": "USD"
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/CartLine/3",
+        "quantity": 5,
+        "cost": {
+          "subtotalAmount": {
+            "amount": "50.00",
+            "currencyCode": "USD"
+          }
+        }
+      }
+    ],
+    "cost": {
+      "subtotalAmount": {
+        "amount": "275.00",
+        "currencyCode": "USD"
+      }
+    }
+  },
+  "discount": {
+    "discountClasses": ["ORDER", "PRODUCT"]
+  }
+} 
